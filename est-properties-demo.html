@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EST_properties & invest | Immobilier à l’est d’Alger</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FAF9F6;--w:#fff;--ink:#161616;--mut:#5c5a55;--gold:#B8923A;--gold2:#9A782C;--gtx:#7d621f;--line:#e6e1d5}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font:16px/1.6 'Plus Jakarta Sans',system-ui,sans-serif;background:var(--bg);color:var(--ink)}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;line-height:1.15}
+h2{font-size:clamp(2rem,5vw,3rem);margin-bottom:20px}h3{font-size:1.45rem}
+a{color:inherit;text-decoration:none}img{display:block;width:100%;object-fit:cover;background:#d8d2c4}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.wrap{max-width:1140px;margin:auto;padding:0 20px}section{padding:64px 0}
+.btn{display:inline-block;background:var(--gold);color:var(--ink);border:1px solid var(--gold);padding:11px 20px;font-family:inherit;font-size:.9rem;font-weight:700;cursor:pointer;border-radius:2px;transition:.2s;text-align:center}
+.btn:hover{background:var(--gold2);border-color:var(--gold2)}
+.ghost{background:transparent;color:inherit;border-color:currentColor}.ghost:hover{color:var(--ink)}
+header{position:sticky;top:0;z-index:20;background:rgba(250,249,246,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:16px;min-height:68px}
+.logo{margin-inline-end:auto;font-weight:700;font-size:.85rem;letter-spacing:.04em;color:#161616;white-space:nowrap}
+.logo b{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.55rem;color:#B8923A}
+#menu{display:flex;align-items:center;gap:20px}
+nav{display:flex;gap:18px;font-size:.88rem;font-weight:500;white-space:nowrap}
+#burger{display:none}
+@media(min-width:769px) and (max-width:1023px){header .wrap{gap:10px;padding-inline:14px}.logo{font-size:.7rem;letter-spacing:0}.logo b{font-size:1.3rem}#menu{gap:10px}nav{gap:10px;font-size:.76rem}header .btn{padding:8px 10px;font-size:.78rem}}
+@media(max-width:768px){
+header{background:var(--bg)}
+#burger{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:5px;width:46px;height:46px;flex:none;background:var(--w);border:1px solid var(--line);border-radius:4px;cursor:pointer}
+#burger span{width:22px;height:2px;background:#161616;transition:transform .2s,opacity .2s}
+#burger[aria-expanded=true] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+#burger[aria-expanded=true] span:nth-child(2){opacity:0}
+#burger[aria-expanded=true] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+#menu{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:12px;background:#fff;padding:8px 20px 20px;box-shadow:0 14px 24px #0002;max-height:calc(100dvh - 70px);overflow-y:auto}
+#menu.open{display:flex}
+nav{flex-direction:column;gap:0;font-size:1.05rem}
+nav a{padding:15px 4px;border-bottom:1px solid var(--line)}
+#menu .btn{padding:15px;font-size:1rem}
+}
+.hero{min-height:calc(100svh - 68px);display:flex;align-items:flex-end;color:#fff;background:linear-gradient(rgba(10,10,10,.3),rgba(10,10,10,.78)),url(https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1600&q=75) center/cover #3a352b}
+.hero h1{font-size:clamp(2.6rem,7vw,5rem);max-width:13ch}.hero p{max-width:52ch;margin:14px 0 24px}
+.acts{display:flex;flex-wrap:wrap;gap:10px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:40px;border-top:1px solid #fff5;padding-top:18px;font-size:.8rem}
+.stats b{display:block;font-size:clamp(1.1rem,4vw,1.9rem);color:#e6c677}
+.filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px;margin-bottom:12px}
+input,select{width:100%;padding:12px;border:1px solid var(--line);background:var(--w);font:inherit;color:inherit;border-radius:2px}
+label{font-size:.8rem;color:var(--mut)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(285px,1fr));gap:26px;margin-top:20px}
+.card{background:var(--w);border:1px solid var(--line);padding:10px 10px 18px;border-radius:140px 140px 4px 4px;display:flex;flex-direction:column;gap:8px}
+.ph{position:relative}.ph img{height:250px;border-radius:130px 130px 2px 2px}
+.badge{display:inline-block;padding:3px 11px;color:#fff;font-size:.75rem;font-weight:700;border-radius:20px}
+.ph .badge{position:absolute;bottom:10px;inset-inline-start:10px}
+.Disponible{background:#047857}.Réservé{background:#a85a06}.Vendu{background:#526071}
+.price{font-size:1.2rem;font-weight:700;color:var(--gtx)}.price small{display:block;font-size:.8rem;color:var(--mut);font-weight:400}
+.card h3,.card>p,.card>.btn{margin-inline:8px}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;margin:18px 0 24px}
+.note b{font:700 2.6rem 'Cormorant Garamond',Georgia,serif}.stars{color:#B8923A;letter-spacing:3px;font-size:1.15rem}
+.avis{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.avis article{background:var(--w);border:1px solid var(--line);border-top:3px solid var(--gold);padding:22px;border-radius:4px;display:flex;flex-direction:column;gap:10px;overflow-wrap:anywhere}
+.avis footer{background:none;color:var(--mut);padding:0;margin-top:auto;font-size:.85rem}.avis footer b{display:block;color:var(--ink);font-size:1rem}
+textarea{width:100%;padding:12px;border:1px solid var(--line);background:var(--w);font:inherit;color:inherit;resize:vertical}
+.full{grid-column:1/-1}
+.serv{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+.serv div{background:var(--w);padding:30px 24px}.serv h3{margin-bottom:8px}
+#confier{background:var(--w)}#confier .wrap{max-width:720px}
+form{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+#recap{margin-top:18px;padding:16px;border-inline-start:3px solid var(--gold);background:var(--bg);white-space:pre-line}
+dialog{margin:auto;width:min(720px,94vw);max-height:92vh;border:0;border-radius:4px;background:var(--bg);color:inherit;padding:20px}
+dialog::backdrop{background:#000a}
+.x{float:inline-end;border:0;background:none;font-size:1.8rem;cursor:pointer;line-height:1}
+.gal{position:relative;clear:both}.gal img{height:clamp(220px,45vh,390px)}
+.gal button{position:absolute;top:44%;width:42px;height:42px;border:0;border-radius:50%;background:#fffd;font-size:1.3rem;cursor:pointer}
+.gal .p{left:8px}.gal .n{right:8px}
+dl{display:grid;grid-template-columns:auto 1fr;gap:6px 20px;margin:14px 0}dt{color:var(--mut)}
+footer{background:var(--ink);color:#eee;padding:48px 0 96px}footer a{display:inline-block;padding:4px 0}
+.wa{position:fixed;right:16px;bottom:16px;z-index:15;width:58px;height:58px;border-radius:50%;background:#128C7E;display:grid;place-items:center;box-shadow:0 6px 18px #0005}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<a class="logo" href="#top"><b>EST</b> PROPERTIES &amp; INVEST</a>
+<div id="menu">
+<nav aria-label="Navigation principale"><a href="#catalogue">Catalogue</a><a href="#services">Services</a><a href="#avis">Avis clients</a><a href="#confier">Confier un bien</a><a href="#contact">Contact</a></nav>
+<a class="btn" href="tel:+213553349263">Appeler</a>
+</div>
+<button type="button" id="burger" aria-expanded="false" aria-controls="menu" aria-label="Ouvrir le menu"><span></span><span></span><span></span></button>
+</div></header>
+<main id="top">
+<div class="hero"><div class="wrap" style="width:100%;padding-block:40px 28px">
+<h1>Vente, marketing &amp; gestion immobilière</h1>
+<p>Appartements et duplex à l’est d’Alger : Aïn Taya, Surcouf, Bordj El Bahri et Bab Ezzouar.</p>
+<div class="acts"><a class="btn" href="#catalogue">Voir les biens</a><a class="btn ghost" href="https://wa.me/213553349263" target="_blank" rel="noopener">Contacter sur WhatsApp</a></div>
+<div class="stats"><div><b dir="ltr">15,4K</b>abonnés TikTok</div><div><b dir="ltr">57,2K</b>j’aime</div><div><b>Clé en main</b>suivi de votre projet</div></div>
+</div></div>
+
+<section id="catalogue"><div class="wrap">
+<h2>Nos biens à l’est d’Alger</h2>
+<div class="filters">
+<label>Type<select id="ft"><option value="">Tous</option><option>F3</option><option>F4</option><option>Duplex</option></select></label>
+<label>Commune<select id="fc"><option value="">Toutes</option><option>Aïn Taya</option><option>Surcouf</option><option>Bordj El Bahri</option></select></label>
+<label>Statut<select id="fs"><option value="">Tous</option><option>Disponible</option><option>Réservé</option><option>Vendu</option></select></label>
+<label>Recherche<input id="fq" type="search" placeholder="Mot-clé ou référence"></label>
+</div>
+<p id="count" aria-live="polite"></p>
+<div class="grid" id="grid"></div>
+</div></section>
+
+<section id="services"><div class="wrap">
+<h2>Nos services</h2>
+<div class="serv">
+<div><h3>Vente immobilière</h3><p>Estimation, présentation aux acquéreurs, visites et accompagnement jusqu’à la signature.</p></div>
+<div><h3>Marketing &amp; vidéo</h3><p>Mise en valeur de votre bien en vidéos TikTok et Reels, pour le montrer avant la visite.</p></div>
+<div><h3>Gestion locative &amp; patrimoniale</h3><p>Recherche du locataire, suivi des loyers et entretien de votre patrimoine.</p></div>
+</div></div></section>
+
+<section id="avis"><div class="wrap">
+<h2 style="margin-bottom:4px">Avis clients</h2>
+<p style="color:var(--mut);font-size:.85rem">Avis affichés à titre d’exemple pour la version de démonstration.</p>
+<div class="head"><p class="note" id="note" aria-live="polite"></p><button class="btn" id="openAvis">Laisser un avis</button></div>
+<div class="avis" id="list"></div>
+</div></section>
+
+<section id="confier"><div class="wrap">
+<h2>Confiez-nous votre bien</h2>
+<form id="form">
+<label>Nom<input name="nom" required autocomplete="name"></label>
+<label>Téléphone<input name="tel" type="tel" required pattern="[0-9+ ]{9,17}" autocomplete="tel"></label>
+<label>Commune<select name="commune"><option>Aïn Taya</option><option>Surcouf</option><option>Bordj El Bahri</option><option>Bab Ezzouar</option><option>Autre</option></select></label>
+<label>Type de bien<select name="type"><option>F3</option><option>F4</option><option>Duplex</option><option>Villa</option><option>Autre</option></select></label>
+<label>Projet<select name="projet"><option>Vente</option><option>Gestion</option></select></label>
+<button class="btn">Préparer mon message</button>
+</form>
+<div id="out" hidden><p id="recap"></p><a class="btn" id="send" target="_blank" rel="noopener">Envoyer sur WhatsApp</a></div>
+</div></section>
+</main>
+
+<footer id="contact"><div class="wrap">
+<h2>EST_properties &amp; invest</h2>
+<p>Vente, marketing et gestion immobilière</p>
+<p><a href="tel:+213553349263" dir="ltr">0553 34 92 63</a></p>
+<p><a href="https://wa.me/213553349263" target="_blank" rel="noopener">WhatsApp</a> · <a href="https://www.tiktok.com/@est_properties1" target="_blank" rel="noopener">TikTok @est_properties1</a></p>
+<p style="color:#aaa;font-size:.8rem;margin-top:20px">Version de démonstration — annonces et visuels présentés à titre d’exemple</p>
+</div></footer>
+<a class="wa" href="https://wa.me/213553349263" target="_blank" rel="noopener" aria-label="WhatsApp"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8"><path d="M3 21l1.6-4.6A9 9 0 1 1 8 19.6z"/><path d="M9 8c-1 3 3 8 7 7l1-1.6-2.6-1.2-1 1c-1.4-.5-2.5-1.700-3-3l1-1L10.200 7z"/></svg></a>
+
+<dialog id="modal"></dialog>
+<dialog id="dlgAvis" aria-labelledby="tAvis">
+<button class="x" aria-label="Fermer" onclick="this.closest('dialog').close()">×</button>
+<h3 id="tAvis" style="margin-bottom:6px">Laisser un avis</h3>
+<p style="font-size:.85rem;margin-bottom:14px">Démonstration : l’avis disparaît au rechargement de la page.</p>
+<form id="fAvis">
+<label>Nom<input name="nom" required maxlength="30" pattern=".*\S.*"></label>
+<label>Note<select name="n"><option value="5">5 étoiles</option><option value="4">4 étoiles</option><option value="3">3 étoiles</option><option value="2">2 étoiles</option><option value="1">1 étoile</option></select></label>
+<label class="full">Type de projet<select name="type"><option>Achat d’un bien</option><option>Vente d’un bien</option><option>Mise en valeur vidéo</option><option>Gestion locative</option></select></label>
+<label class="full">Commentaire<textarea name="txt" rows="4" required maxlength="400"></textarea></label>
+<button class="btn full">Publier mon avis</button>
+</form>
+</dialog>
+<script>
+const $=s=>document.querySelector(s);
+const img=(id,w=800)=>`https://images.unsplash.com/photo-${id}?w=${w}&q=75&auto=format&fit=crop`;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const PH={living:'1600607687939-ce8a6c25118c',flat:'1522708323590-d24dbb6b0267',room:'1502672260266-1c1ef2d93688',kitchen:'1556912173-3bb406ef7e77',gym:'1534438327276-14e5300c3a48',sea:'1507525428034-b723cf961d3e',house:'1600585154340-be6161a56a0c',salon:'1600566753190-17f0baa2a6c3'};
+const B=(t,ty,c,m,e,p,s,ph)=>({t,ty,c,m,e,p,s,ph:ph.split(' ').map(k=>PH[k])});
+const data=[
+B('Appartement F4 haut standing','F4','Aïn Taya',106,'3e',27000000,'Disponible','living kitchen room'),
+B('Duplex avec terrasse et vue mer','Duplex','Surcouf',250,'4e et 5e',65000000,'Disponible','sea house salon'),
+B('F3 en résidence sécurisée avec salle de sport','F3','Bordj El Bahri',88,'2e',19500000,'Réservé','gym flat room'),
+B('F4 lumineux avec cuisine équipée','F4','Aïn Taya',115,'5e',29500000,'Disponible','kitchen living flat'),
+B('Duplex moderne double séjour','Duplex','Surcouf',210,'1er et 2e',52000000,'Disponible','salon living kitchen'),
+B('Appartement F3 proche plage','F3','Aïn Taya',82,'1er',16800000,'Vendu','room sea flat')];
+data.forEach((b,i)=>b.r='EST-'+(101+i));
+const mil=p=>(p/1e7).toLocaleString('fr-FR',{maximumFractionDigits:2})+(p>=2e7?' milliards':' milliard');
+const price=b=>`<p class="price">${mil(b.p)} <small>de centimes, soit <bdi>${b.p.toLocaleString('fr-FR')} DA</bdi></small></p>`;
+const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+function render(){
+const q=norm($('#fq').value.trim());
+const list=data.filter(b=>(!$('#ft').value||b.ty==$('#ft').value)&&(!$('#fc').value||b.c==$('#fc').value)&&(!$('#fs').value||b.s==$('#fs').value)&&norm([b.t,b.r,b.c,b.ty].join(' ')).includes(q));
+$('#count').textContent=list.length?list.length+' bien(s) trouvé(s)':'Aucun bien ne correspond. Élargissez les filtres ou contactez-nous sur WhatsApp.';
+$('#grid').innerHTML=list.map(b=>`<article class="card"><div class="ph"><img loading="lazy" src="${img(b.ph[0])}" alt="Photo d’illustration : ${esc(b.t)}"><span class="badge ${b.s}">${b.s}</span></div><h3>${esc(b.t)}</h3><p>${b.c} · ${b.m} m² · ${b.ty} · ${b.r}</p>${price(b)}<button class="btn" data-r="${b.r}">Voir la fiche</button></article>`).join('');
+}
+function open_(b){
+let i=0;const m=$('#modal');
+const msg=`Bonjour, je suis intéressé(e) par le bien ${b.r} : ${b.t} (${b.c}). Est-il toujours disponible ?`;
+m.innerHTML=`<button class="x" aria-label="Fermer">×</button><h3>${esc(b.t)}</h3><div class="gal"><img alt="Photo d’illustration"><button class="p" aria-label="Photo précédente">‹</button><button class="n" aria-label="Photo suivante">›</button></div><p class="num"></p>${price(b)}<span class="badge ${b.s}">${b.s}</span><dl><dt>Surface</dt><dd>${b.m} m²</dd><dt>Typologie</dt><dd>${b.ty}</dd><dt>Commune</dt><dd>${b.c}</dd><dt>Étage</dt><dd>${esc(b.e)}</dd><dt>Papiers</dt><dd>Acte + Livret foncier</dd><dt>Référence</dt><dd>${b.r}</dd></dl>${b.s=='Vendu'?'<p>Ce bien est vendu. Contactez-nous pour un bien similaire.</p>':`<a class="btn" target="_blank" rel="noopener" href="https://wa.me/213553349263?text=${encodeURIComponent(msg)}">Demander ce bien sur WhatsApp</a>`}`;
+const show=d=>{i=(i+d+b.ph.length)%b.ph.length;m.querySelector('.gal img').src=img(b.ph[i],1200);m.querySelector('.num').textContent=`Photo ${i+1} / ${b.ph.length}`};
+m.querySelector('.p').onclick=()=>show(-1);m.querySelector('.n').onclick=()=>show(1);
+m.querySelector('.x').onclick=()=>m.close();show(0);m.showModal();
+}
+$('#grid').onclick=e=>{const r=e.target.dataset.r;if(r)open_(data.find(b=>b.r==r))};
+['ft','fc','fs','fq'].forEach(id=>$('#'+id).oninput=render);
+$('#form').onsubmit=e=>{e.preventDefault();const f=Object.fromEntries(new FormData(e.target));const t=`Bonjour EST_properties & invest,\nJe souhaite vous confier un bien.\nNom : ${f.nom}\nTéléphone : ${f.tel}\nCommune : ${f.commune}\nType : ${f.type}\nProjet : ${f.projet}`;$('#recap').textContent=t;$('#send').href='https://wa.me/213553349263?text='+encodeURIComponent(t);$('#out').hidden=false};
+$('#form').oninput=()=>$('#out').hidden=true;
+const avis=[
+{nom:'Karim B.',n:5,type:'Achat d’un F4 à Aïn Taya',date:'Novembre 2026',txt:'Visite bien organisée et réponses claires sur l’acte et le livret foncier. Nous avons avancé sans mauvaise surprise.'},
+{nom:'Nadia M.',n:5,type:'Vente d’un duplex à Surcouf',date:'Octobre 2026',txt:'L’équipe a bien présenté la terrasse et la vue mer. Les visites étaient ciblées et j’étais informée à chaque étape.'},
+{nom:'Yacine H.',n:4,type:'Mise en valeur vidéo TikTok',date:'Septembre 2026',txt:'La vidéo a mis l’appartement en valeur et nous a apporté des appels sérieux. J’aurais aimé la recevoir un peu plus tôt.'},
+{nom:'Samira K.',n:5,type:'Gestion locative à Bordj El Bahri',date:'Août 2026',txt:'Je n’habite pas à côté, le suivi du locataire et des loyers me simplifie vraiment la vie.'}];
+const stars=n=>`<span class="stars" role="img" aria-label="${n} étoiles sur 5">${'★'.repeat(n)}${'☆'.repeat(5-n)}</span>`;
+function renderAvis(){
+const m=avis.reduce((t,a)=>t+a.n,0)/avis.length;
+$('#note').innerHTML=`<b>${m.toLocaleString('fr-FR',{minimumFractionDigits:1,maximumFractionDigits:1})} / 5</b> ${stars(Math.round(m))}<br>${avis.length} avis fictifs de démonstration`;
+$('#list').innerHTML=avis.map(a=>`<article>${stars(a.n)}<p>${esc(a.txt)}</p><footer><b>${esc(a.nom)}</b>${esc(a.type)}<br>${a.date}</footer></article>`).join('');
+}
+$('#openAvis').onclick=()=>$('#dlgAvis').showModal();
+$('#fAvis').onsubmit=e=>{e.preventDefault();const f=Object.fromEntries(new FormData(e.target));const d=new Date().toLocaleDateString('fr-FR',{month:'long',year:'numeric'});avis.unshift({nom:f.nom.trim(),n:+f.n,type:f.type,txt:f.txt.trim(),date:d[0].toUpperCase()+d.slice(1)});renderAvis();e.target.reset();$('#dlgAvis').close();$('#avis').scrollIntoView()};
+const burger=$('#burger'),menu=$('#menu');
+function setMenu(open){menu.classList.toggle('open',open);burger.setAttribute('aria-expanded',open);burger.setAttribute('aria-label',open?'Fermer le menu':'Ouvrir le menu')}
+burger.onclick=()=>setMenu(!menu.classList.contains('open'));
+document.addEventListener('click',e=>{if(!burger.contains(e.target)&&(!menu.contains(e.target)||e.target.closest('a')))setMenu(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&menu.classList.contains('open')){setMenu(false);burger.focus()}});
+matchMedia('(min-width:769px)').addEventListener('change',()=>setMenu(false));
+render();renderAvis();
+</script>
+</body>
+</html>
